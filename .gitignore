@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.idea/
+*.swp
+*.swo
+wp-content/plugins/*/
+wp-content/themes/*/
+wp-config.php
+.htaccess
